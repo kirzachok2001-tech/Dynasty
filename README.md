@@ -1,15 +1,15 @@
 # Династия для Android
 
-**[Скачать Династию 2.4.50 для Android 8.0+ (ARM64)](https://github.com/kirzachok2001-tech/Dynasty/releases/download/v2.4.50/Dynasty-2.4.50-arm64-v8a.apk)** · [Универсальный APK](https://github.com/kirzachok2001-tech/Dynasty/releases/download/v2.4.50/Dynasty-2.4.50-universal.apk) · [Все выпуски](https://github.com/kirzachok2001-tech/Dynasty/releases)
+**[Скачать Династию 2.4.74 для Android 8.0+ (ARM64)](https://github.com/kirzachok2001-tech/Dynasty/releases/download/v2.4.74/Dynasty-2.4.74-arm64-v8a.apk)** · [Универсальный APK](https://github.com/kirzachok2001-tech/Dynasty/releases/download/v2.4.74/Dynasty-2.4.74-universal.apk) · [Все выпуски](https://github.com/kirzachok2001-tech/Dynasty/releases)
 
-Династия подбирает настройки подключения для YouTube и Discord. Для Telegram предусмотрен встроенный прокси. Настройки сохраняются отдельно для каждой сети.
+Династия подбирает настройки подключения для YouTube и Discord. Для Telegram предусмотрен встроенный прокси. При повторном подключении приложение использует сохранённый отчёт для этой сети.
 
 ## Какой файл выбрать
 
 | Файл | Для каких устройств |
 | --- | --- |
-| [ARM64](https://github.com/kirzachok2001-tech/Dynasty/releases/download/v2.4.50/Dynasty-2.4.50-arm64-v8a.apk) | Большинство современных телефонов на Android. Этот вариант проверен на Xiaomi и MEIZU. |
-| [Universal](https://github.com/kirzachok2001-tech/Dynasty/releases/download/v2.4.50/Dynasty-2.4.50-universal.apk) | Если архитектура неизвестна или ARM64 не устанавливается. Включает ARM64, ARMv7, x86 и x86-64. На 32-битных x86 режим VPN с подпиской недоступен. |
+| [ARM64](https://github.com/kirzachok2001-tech/Dynasty/releases/download/v2.4.74/Dynasty-2.4.74-arm64-v8a.apk) | Большинство современных телефонов на Android. Этот вариант проверен на Xiaomi и MEIZU. |
+| [Universal](https://github.com/kirzachok2001-tech/Dynasty/releases/download/v2.4.74/Dynasty-2.4.74-universal.apk) | Если архитектура неизвестна или ARM64 не устанавливается. Включает ARM64, ARMv7, x86 и x86-64. На 32-битных x86 режим VPN с подпиской недоступен. |
 
 ## Первый запуск
 
@@ -18,8 +18,12 @@
 3. При первом подключении к сети дождитесь сохранения отчёта. Проверка может занять **20–30 минут или дольше**. Прогресс виден на главном экране. Пока идёт подбор, видео может не загружаться.
 4. При возвращении в знакомую сеть приложение сначала проверит сохранённые настройки. Для Telegram при необходимости нажмите «Подключить прокси».
 
+## Если в телефоне две SIM-карты
+
+Для мобильного интернета Династия различает сети по коду оператора. При разных кодах для каждой сети сохраняется свой профиль. Две SIM с одинаковым кодом используют один профиль. Если Android не сообщает код оператора, используется общий мобильный профиль.
+
 ## О выпуске
 
-Версия 2.4.50 доступна для тестирования. Результат зависит от сети и оператора. [Что изменилось в этой версии](https://github.com/kirzachok2001-tech/Dynasty/releases/tag/v2.4.50) · [Контрольные суммы SHA-256](https://github.com/kirzachok2001-tech/Dynasty/releases/download/v2.4.50/SHA256SUMS.txt)
+Версия 2.4.74 доступна для тестирования. Результат зависит от сети и оператора. [Что изменилось в этой версии](https://github.com/kirzachok2001-tech/Dynasty/releases/tag/v2.4.74) · [Контрольные суммы SHA-256](https://github.com/kirzachok2001-tech/Dynasty/releases/download/v2.4.74/SHA256SUMS.txt)
 
 Для установки нужен файл с расширением **.apk** из раздела **Assets**. Встроенные сведения о лицензиях находятся в приложении.
